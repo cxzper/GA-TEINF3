@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class PlayerMovment : MonoBehaviour
 {
     public Rigidbody2D rb;
+    public Animator animator;
     bool isFacingRight = true;
 
     [Header("Movment")]
@@ -58,6 +59,11 @@ public class PlayerMovment : MonoBehaviour
             rb.linearVelocity = newVelocity;
             Flip();
         }
+        
+        animator.SetFloat("yVelocity", rb.linearVelocity.y);
+        animator.SetFloat("magnitude", rb.linearVelocity.magnitude);
+        animator.SetBool("isWallsliding", isWallSliding);
+
     }
     public void Move(InputAction.CallbackContext context)
     {
@@ -72,11 +78,13 @@ public class PlayerMovment : MonoBehaviour
                 //Håll ner Hopp knappen fullt = Högst hopp som möjligt
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x,jumpPower);
                 JumpsRemaining--;
+                animator.SetTrigger("jump");
             }
             else if (context.canceled)
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x , rb.linearVelocity.y * 0.5f);
                 JumpsRemaining--;
+                animator.SetTrigger("jump");
             }
         }
 
@@ -86,6 +94,7 @@ public class PlayerMovment : MonoBehaviour
             isWallJumping = true;
             rb.linearVelocity = new Vector2(walljumpDirection * wallJumpPower.x, wallJumpPower.y);
             walljumptimer = 0f;
+            animator.SetTrigger("jump");
 
             //Force Flip
             if (Mathf.Sign(transform.localScale.x) != walljumpDirection)
