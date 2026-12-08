@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: Frame_0
     originalName: 
-    pivot: {x: 0.5, y: -0.5277778}
+    pivot: {x: 0.5, y: -0.083333336}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -150,7 +150,7 @@ ScriptedImporter:
     uvTransform: {x: 4, y: 90}
   - name: Frame_1
     originalName: 
-    pivot: {x: 0.5, y: -0.41025642}
+    pivot: {x: 0.5, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -171,7 +171,7 @@ ScriptedImporter:
     uvTransform: {x: 4, y: 334}
   - name: Frame_2
     originalName: 
-    pivot: {x: 0.5, y: -0.41025642}
+    pivot: {x: 0.5, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -192,7 +192,7 @@ ScriptedImporter:
     uvTransform: {x: 92, y: 4}
   - name: Frame_3
     originalName: 
-    pivot: {x: 0.4814815, y: -0.41025642}
+    pivot: {x: 0.4814815, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -213,7 +213,7 @@ ScriptedImporter:
     uvTransform: {x: 4, y: 420}
   - name: Frame_4
     originalName: 
-    pivot: {x: 0.44117647, y: -0.5714286}
+    pivot: {x: 0.44117647, y: -0.11428572}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -234,7 +234,7 @@ ScriptedImporter:
     uvTransform: {x: 4, y: 170}
   - name: Frame_5
     originalName: 
-    pivot: {x: 0.4888889, y: -0.41025642}
+    pivot: {x: 0.4888889, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -255,7 +255,7 @@ ScriptedImporter:
     uvTransform: {x: 92, y: 90}
   - name: Frame_6
     originalName: 
-    pivot: {x: 0.4385965, y: -0.41025642}
+    pivot: {x: 0.4385965, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -276,7 +276,7 @@ ScriptedImporter:
     uvTransform: {x: 4, y: 248}
   - name: Frame_7
     originalName: 
-    pivot: {x: 0.4375, y: -0.41025642}
+    pivot: {x: 0.4375, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -315,7 +315,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 25
-        y: 38
+        y: 6
         width: 78
         height: 72
       spriteId: f6bdc1e5857784c4dbbe5ef02ac5882b
@@ -324,7 +324,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 36
-        y: 32
+        y: 0
         width: 56
         height: 78
       spriteId: b5d26bb70bf72e34995ca72e5e390c38
@@ -333,7 +333,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 41
-        y: 32
+        y: 0
         width: 46
         height: 78
       spriteId: 64957e3b20bd1ff4ea9cc64b1f565f0b
@@ -342,7 +342,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 38
-        y: 32
+        y: 0
         width: 54
         height: 78
       spriteId: 58b411e81b125ce4682a86d7f63b495c
@@ -351,7 +351,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 34
-        y: 40
+        y: 8
         width: 68
         height: 70
       spriteId: 48d1a672356d9c24f833c6bd47334945
@@ -360,7 +360,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 42
-        y: 32
+        y: 0
         width: 45
         height: 78
       spriteId: 09a220f2cf7bfbb4582ac4e9dfac0bc7
@@ -369,7 +369,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 39
-        y: 32
+        y: 0
         width: 57
         height: 78
       spriteId: 60785302ae1b38b4083d35fe86669853
@@ -378,7 +378,7 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 29
-        y: 32
+        y: 0
         width: 80
         height: 78
       spriteId: dbf63193b8a31e440a5ed5711c4a3190
@@ -391,4 +391,4 @@ ScriptedImporter:
   generatePhysicsShape: 0
   secondarySpriteTextures: []
   previousTextureSize: {x: 256, y: 512}
-  canvasSize: {x: 128, y: 128}
+  canvasSize: {x: 128, y: 96}

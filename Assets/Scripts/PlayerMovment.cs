@@ -64,6 +64,7 @@ public class PlayerMovment : MonoBehaviour
         animator.SetFloat("magnitude", rb.linearVelocity.magnitude);
         animator.SetBool("isWallsliding", isWallSliding);
 
+
     }
     public void Move(InputAction.CallbackContext context)
     {
@@ -162,10 +163,12 @@ public class PlayerMovment : MonoBehaviour
         {
             JumpsRemaining = MaxJumps;
             isGrounded = true;
+            animator.SetBool("isGrounded", true);
         }
         else
         {
             isGrounded = false;
+            animator.SetBool("isGrounded", false);
         }
     }
     private bool WallCheck()

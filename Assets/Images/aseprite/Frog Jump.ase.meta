@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: Frog Jump
     originalName: 
-    pivot: {x: 0.5063291, y: 0}
+    pivot: {x: 0.49275362, y: -0.11111112}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,8 +137,8 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 79
-      height: 80
+      width: 69
+      height: 72
     spriteID: 28cdd40d6722eda45a30405af7f733f2
     spriteBone: []
     spriteOutline: []
@@ -167,10 +167,10 @@ ScriptedImporter:
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
-        x: 0
-        y: 0
-        width: 79
-        height: 80
+        x: 6
+        y: 8
+        width: 69
+        height: 72
       spriteId: 28cdd40d6722eda45a30405af7f733f2
     linkedCells: []
     tileCells: []
