@@ -6,6 +6,7 @@ public class PlayerMovment : MonoBehaviour
 {
     public Rigidbody2D rb;
     public Animator animator;
+    public ParticleSystem smokeFX;
     bool isFacingRight = true;
 
     [Header("Movment")]
@@ -79,13 +80,13 @@ public class PlayerMovment : MonoBehaviour
                 //Håll ner Hopp knappen fullt = Högst hopp som möjligt
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x,jumpPower);
                 JumpsRemaining--;
-                animator.SetTrigger("jump");
+                JumpFX();
             }
             else if (context.canceled)
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x , rb.linearVelocity.y * 0.5f);
                 JumpsRemaining--;
-                animator.SetTrigger("jump");
+                JumpFX();
             }
         }
 
@@ -95,7 +96,7 @@ public class PlayerMovment : MonoBehaviour
             isWallJumping = true;
             rb.linearVelocity = new Vector2(walljumpDirection * wallJumpPower.x, wallJumpPower.y);
             walljumptimer = 0f;
-            animator.SetTrigger("jump");
+            JumpFX();
 
             //Force Flip
             if (Mathf.Sign(transform.localScale.x) != walljumpDirection)
@@ -109,6 +110,11 @@ public class PlayerMovment : MonoBehaviour
             Invoke(nameof(CancelWallJump), wallJumpTime - 0.2f); //Wall Jump = 0.5f -- Jump again = 0.6f
         }
 
+    }
+    public void JumpFX()
+    {
+        animator.SetTrigger("jump");
+        smokeFX.Play();
     }
     public void ProcessGravity()
     {
@@ -185,6 +191,7 @@ public class PlayerMovment : MonoBehaviour
             ls.x *= -1;
             transform.localScale = ls;
         }
+
     }
 
 
