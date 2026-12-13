@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: Ground
     originalName: 
-    pivot: {x: 0.5, y: -0.032258064}
+    pivot: {x: 0.5, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,9 +137,9 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 1000
-      height: 31
-    spriteID: 8043b51d8e68daa49bf627b02a9205b2
+      width: 64
+      height: 64
+    spriteID: 371c4a885a6603549985f5704877a290
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -168,10 +168,10 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 0
-        y: 1
-        width: 1000
-        height: 31
-      spriteId: 8043b51d8e68daa49bf627b02a9205b2
+        y: 0
+        width: 64
+        height: 64
+      spriteId: 371c4a885a6603549985f5704877a290
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
@@ -180,5 +180,5 @@ ScriptedImporter:
   platformSettings: []
   generatePhysicsShape: 0
   secondarySpriteTextures: []
-  previousTextureSize: {x: 1024, y: 64}
-  canvasSize: {x: 1000, y: 32}
+  previousTextureSize: {x: 128, y: 128}
+  canvasSize: {x: 64, y: 64}
