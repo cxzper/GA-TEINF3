@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: Tiles
     originalName: 
-    pivot: {x: 4.5258064, y: -0.32298136}
+    pivot: {x: 3.7018468, y: -0.18055555}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,8 +137,8 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 310
-      height: 161
+      width: 379
+      height: 288
     spriteID: d360765ea40279042af2ef4e04ed2549
     spriteBone: []
     spriteOutline: []
@@ -169,8 +169,8 @@ ScriptedImporter:
       cellRect:
         x: 109
         y: 52
-        width: 310
-        height: 161
+        width: 379
+        height: 288
       spriteId: d360765ea40279042af2ef4e04ed2549
     linkedCells: []
     tileCells: []
@@ -180,5 +180,5 @@ ScriptedImporter:
   platformSettings: []
   generatePhysicsShape: 0
   secondarySpriteTextures: []
-  previousTextureSize: {x: 512, y: 256}
+  previousTextureSize: {x: 512, y: 512}
   canvasSize: {x: 3024, y: 4032}
