@@ -155,7 +155,7 @@ public class PlayerMovment : MonoBehaviour
                 isSliding = true;
 
             }
-            if (context.canceled)
+            if ()
             {
                 if (slideCooldown >= 0f)
                 {
