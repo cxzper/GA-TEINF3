@@ -2,12 +2,13 @@ using UnityEngine;
 
 public class Collector : MonoBehaviour
 {
-    private void OnTriggerEnter2D(Collider2D collision)
+    public CoinManager cm;
+    private void OnTriggerEnter2D(Collider2D other)
     {
-        IItem item = collision.GetComponent<IItem>();
-        if (item != null)
+        if (other.gameObject.CompareTag("Collectible"))
         {
-            item.Collect();
+            Destroy(other.gameObject);
+            cm.coinCount += 1;
         }
     }
 }

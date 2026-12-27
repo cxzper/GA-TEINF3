@@ -1,0 +1,25 @@
+            
+            
+            //old code
+            rb.AddForce(new Vector2(horizontalMovement * moveSpeed, 0f), ForceMode2D.Force);
+            //Vector2 newVelocity = new Vector2(horizontalMovement * moveSpeed, rb.linearVelocity.y);
+            //rb.linearVelocity = newVelocity;
+            if (rb.linearVelocity.x > moveSpeed || rb.linearVelocity.x < -moveSpeed)
+            {
+                rb.linearVelocity = new Vector2(moveSpeed * horizontalMovement, rb.linearVelocity.y);
+            }
+            if (horizontalMovement == 0)
+            {
+                animator.SetBool("IsRunning", false);
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x * 0.9f, rb.linearVelocity.y);
+            }
+            else if (horizontalMovement != 0)
+            {
+                animator.SetBool("IsRunning", true);
+            }
+
+
+
+
+
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpPower);
